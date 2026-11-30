@@ -1,96 +1,129 @@
 # Using Movie Data to Guide Content Promotion
 
 **BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Movies final project option.
+**Project Team:** Diego Mendez, Alexia Davila, and Shwe Sein
 
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
+## Project Summary
+This project uses movie metadata and historical audience ratings to identify movie characteristics associated with higher audience ratings and support data-driven content promotion decisions. 
+The dataset contains 9,082 movies and 99,810 individual audience ratings.
+Of the 1,300 movies with at least 20 ratings, 217 (16.7%) received an average audience rating of 4.0 or higher.
+The unit of analysis is one movie, identified by a unique movieId. 
 
-## Start Here
+## Installation
 
-Open:
+To reproduce this analysis, clone the repository and open the project directory.
 
 ```bash
-notebooks/movie_promotion_analysis.ipynb
+git clone https://github.com/diegomend133/BAN5003-Final-Project-DiegoMendez-AlexiaDavila-ShweSein.git
+cd BAN5003-Final-Project-DiegoMendez-AlexiaDavila-ShweSein
 ```
 
-The notebook includes starter sections for:
-
-- loading the data
-- basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
-- final interpretation, ethics, and recommendations
-
-The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
-
-## Data
-
-The curated CSV files are in:
+Create a Python virtual environment:
 
 ```bash
-data/
+python -m venv .venv
 ```
 
-This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
-
-Important: `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
-
-See `data/README.md` for row meaning, expected keys, and join guidance for each file.
-
-## SQL with DuckDB
-
-The starter notebook uses DuckDB to run SQL directly on your pandas DataFrames and on the exported ABT CSV file, for example to check row counts, key uniqueness, and one aggregation against the pandas result. Milestone 2 requires at least one DuckDB query on your own project data. Using a hosted database such as Neon is optional and has no course guide.
-
-## Working Environment
-
-Recommended path:
-
-1. Create your own repository from this template.
-2. Open the repository in GitHub Codespaces.
-3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
-5. Run cells from top to bottom.
-
-Local path:
+Activate the virtual environment in GitHub Codespaces, macOS, or Linux:
 
 ```bash
-conda activate base
+source .venv/bin/activate
+```
+
+For Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install the required dependencies:
+
+```bash
 python -m pip install -r requirements.txt
-code .
 ```
 
-On the UTSA campus network Codespaces may not connect; use the local setup there (see the Canvas page on local setup).
+Open the project in VS Code or GitHub Codespaces and select the virtual environment as the Python notebook kernel.
 
-## Expected Repository Organization
+## Data Loading
 
-Use the existing folders:
+The project uses five curated CSV files located in the `data/` directory:
 
-- `notebooks/`: your project notebook
-- `data/`: provided data files
-- `outputs/`: required final ABT (`outputs/movies_final_abt.csv`) and data dictionary (`outputs/movies_data_dictionary.csv`), plus model metrics or other exported outputs
-- `reports/`: HTML report exported from your final notebook, and other final report files
+| File | Description |
+|---|---|
+| `movies_metadata.csv` | Movie characteristics and metadata |
+| `ratings.csv` | Individual audience ratings |
+| `credits_curated.csv` | Director and cast information |
+| `keywords_curated.csv` | Movie-related keywords |
+| `links.csv` | Movie identifier mappings |
 
-## Required Output Files
+The datasets are loaded into pandas DataFrames using Python. Audience ratings are aggregated by `movieId` before merging to maintain one row per movie.
 
-Your final repository must include these two files with these exact names:
+Data validation includes checking for missing identifiers, duplicate keys, and matching records across datasets before constructing the analytical base table (ABT).
 
-- `outputs/movies_final_abt.csv`: your final ABT
-- `outputs/movies_data_dictionary.csv`: the data dictionary for every column in your final ABT
+## Running the Analysis
 
-The last code cell of the starter notebook shows how to save them.
+Open the following Jupyter notebook:
+
+`notebooks/movie_promotion_analysis.ipynb`
+
+Select the Python virtual environment created during installation as the notebook kernel.
+
+Run the notebook cells from top to bottom. The current analysis includes the following steps:
+
+1. Load movie metadata and audience ratings.
+2. Load credits, keywords, and movie identifier mappings.
+3. Validate data quality, missing identifiers, duplicate keys, and matching records.
+4. Aggregate audience ratings at the movie level.
+
+The remaining ABT construction, SQL validation, and final analytical steps will be documented once the notebook is complete.
+
+### SQL Validation
+
+DuckDB is used for SQL-based data validation and analysis.
+
+Final SQL queries and execution instructions will be documented once the analysis is complete.
+
+## Where Results Live
+
+The following table connects the preliminary project findings to the notebook cells that produced them.
+
+| Finding | Result | Notebook Location |
+|---|---:|---|
+| Total movies | 9,082 | Code Cell 1 |
+| Total audience ratings | 99,810 | Code Cell 1 |
+| Duplicate movie IDs | 0 | Code Cell 2 |
+| Missing movie IDs | 0 | Code Cell 2 |
+| Movies with audience ratings | 9,025 | Code Cell 3 |
+| Movies with at least 20 ratings | 1,300 | Code Cell 4 |
+| Movies meeting high-rating criteria | 217 | Code Cell 4 |
+| Percentage meeting high-rating criteria | 16.7% | Calculated from Code Cell 4 |
+
+### Repository Organization
+
+- `notebooks/`: Project analysis notebook.
+- `data/`: Source datasets.
+- `outputs/`: Final analytical outputs.
+- `reports/`: Exported HTML report and supporting report files.
+
+### Expected Output Files
+
+- `outputs/movies_final_abt.csv`: Final movie-level analytical base table.
+- `outputs/movies_data_dictionary.csv`: Definitions of the variables included in the final ABT.
+
+Additional findings, analytical outputs, and their corresponding notebook locations will be documented once the final analysis is complete.
 
 ## Export the HTML Report
 
-First, run **Restart & Run All** in your notebook and save it. Then, from the repository root, run:
+Run all notebook cells and save the completed notebook before exporting the HTML report.
+
+From the repository root, run:
 
 ```bash
-jupyter nbconvert --to html --output-dir reports notebooks/movies_project_starter.ipynb
+jupyter nbconvert --to html --output-dir reports notebooks/movie_promotion_analysis.ipynb
 ```
 
-This creates `reports/movies_project_starter.html`. If you renamed your notebook, use its file name in the command.
+This creates `reports/movie_promotion_analysis.html`, which contains the analysis, visualizations, and notebook outputs.
 
 ## Final Submission
 
