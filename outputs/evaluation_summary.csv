@@ -1,0 +1,8 @@
+Metric,Value
+Movies selected for promotion,20.0
+Successful recommendations,18.0
+Unsuccessful recommendations,2.0
+Precision at 20 (%),90.0
+Baseline success rate (%),39.23
+Expected successes from random selection,7.85
+Promotional lift,2.29

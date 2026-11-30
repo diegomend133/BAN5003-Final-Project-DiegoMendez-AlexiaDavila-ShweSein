@@ -1,114 +1,111 @@
 # Using Movie Data to Guide Content Promotion
 
-**BAN 6003: Data Management and Analytics Integration**  
-**Final Project GitHub Template**
+**BAN 6003: Data Management and Analytics Integration**
 
-This repository contains the project starter notebook, curated data files, environment files, and output folders for the Movies final project option.
+**Project Title: Movie Promotion and Audience Rating Prediction**
 
-Detailed project instructions, milestone requirements, due dates, rubric, report guide, and presentation guide are provided in Canvas/LMS.
+## Team Members
+
+- Diego Mendez
+- Alexia Davila
+- Shwe Sein
+
+## Project Overview
+
+This project examines how historical movie characteristics and audience ratings can be used to identify movies worth considering for promotional campaigns. The goal is to develop a structured approach that helps marketing teams prioritize movies rather than selecting titles without supporting data.
+
+The project integrates data preparation, SQL validation, predictive modeling, and generative AI to support business recommendations.
 
 ## Start Here
 
-Open:
+Open the final project notebook:
 
-```bash
-notebooks/movie_promotion_analysis.ipynb
-```
+`notebooks/movie_promotion_analysis.ipynb`
 
-The notebook includes starter sections for:
+The notebook includes:
 
-- loading the data
-- basic data profiling
-- Milestone 1
-- Milestone 2
-- Milestone 3
-- final interpretation, ethics, and recommendations
-
-The starter notebook is not a finished project. Replace placeholders, add your own code, explain your decisions, and build your own final report.
+- Business problem and project objectives
+- Data loading and profiling
+- Data cleaning and integration
+- Analytical base table construction
+- Feature engineering and target definition
+- Predictive modeling and evaluation
+- Promotional candidate rankings
+- Gemini AI-generated recommendations
+- Data dictionary and output exports
+- DuckDB SQL validation
+- Final interpretation, ethics, and recommendations
+- AI use disclosure
 
 ## Data
 
-The curated CSV files are in:
+The curated CSV files are located in the `data/` folder.
 
-```bash
-data/
-```
+| File | Description |
+|---|---|
+| movies_metadata.csv | Movie characteristics and metadata |
+| ratings.csv | Individual audience ratings |
+| links.csv | Movie identifiers across databases |
+| credits_curated.csv | Director and cast information |
+| keywords_curated.csv | Keywords associated with movies |
 
-This option uses movie metadata, user ratings, links, credits, and keywords. A common final ABT is one row per movie.
+The ratings dataset contains individual rating events rather than one record per movie. Ratings were aggregated by movieId before being merged into the movie-level analytical base table.
 
-Important: `ratings.csv` is rating-event-level, not movie-level. Aggregate ratings by `movieId` before merging ratings into a movie-level ABT.
+The final ABT contains 9,082 movies and 32 columns, with one row per movie. Of these movies, 1,300 met the minimum requirement of 20 audience ratings and were eligible for predictive modeling.
 
-See `data/README.md` for row meaning, expected keys, and join guidance for each file.
+A movie was classified as highly rated if its average user rating was at least 3.75 and it met the minimum rating requirement.
+
+See `data/README.md` for additional information about the original datasets.
 
 ## SQL with DuckDB
 
-The starter notebook uses DuckDB to run SQL directly on your pandas DataFrames and on the exported ABT CSV file, for example to check row counts, key uniqueness, and one aggregation against the pandas result. Milestone 2 requires at least one DuckDB query on your own project data. Using a hosted database such as Neon is optional and has no course guide.
+DuckDB was used to independently validate the final analytical base table.
+
+The SQL validation confirmed:
+
+- Total movies: 9,082
+- Unique movie IDs: 9,082
+- Movies eligible for predictive modeling: 1,300
+
+These results matched the counts obtained through pandas.
 
 ## Working Environment
 
-Recommended path:
+### GitHub Codespaces
 
-1. Create your own repository from this template.
-2. Open the repository in GitHub Codespaces.
-3. Wait for dependencies to install automatically.
-4. Open the starter notebook.
-5. Run cells from top to bottom.
+1. Open the project repository in GitHub.
+2. Select Code and open a GitHub Codespace.
+3. Wait for the environment to initialize.
+4. Install the project dependencies if necessary:
 
-Local path:
+   `python -m pip install -r requirements.txt`
 
-```bash
-conda activate base
-python -m pip install -r requirements.txt
-code .
-```
+5. Open `notebooks/movie_promotion_analysis.ipynb`.
+6. Select the Python kernel.
+7. Run the notebook cells from top to bottom.
 
-On the UTSA campus network Codespaces may not connect; use the local setup there (see the Canvas page on local setup).
+### Local Environment
 
-## Expected Repository Organization
+Clone or download the repository and open it in Visual Studio Code.
 
-Use the existing folders:
+From the repository root, run:
 
-- `notebooks/`: your project notebook
-- `data/`: provided data files
-- `outputs/`: required final ABT (`outputs/movies_final_abt.csv`) and data dictionary (`outputs/movies_data_dictionary.csv`), plus model metrics or other exported outputs
-- `reports/`: HTML report exported from your final notebook, and other final report files
+`conda activate base`
 
-## Required Output Files
+`python -m pip install -r requirements.txt`
 
-Your final repository must include these two files with these exact names:
+`code .`
 
-- `outputs/movies_final_abt.csv`: your final ABT
-- `outputs/movies_data_dictionary.csv`: the data dictionary for every column in your final ABT
+Open the final notebook and select the appropriate Python kernel.
 
-The last code cell of the starter notebook shows how to save them.
+On the UTSA campus network, GitHub Codespaces may not connect. The local environment can be used as an alternative.
 
-## Export the HTML Report
+## Gemini API Setup
 
-First, run **Restart & Run All** in your notebook and save it. Then, from the repository root, run:
+The recommendation layer uses Google Gemini through the google-genai Python library.
 
-```bash
-jupyter nbconvert --to html --output-dir reports notebooks/movies_project_starter.ipynb
-```
+To reproduce the AI-generated recommendations:
 
-This creates `reports/movies_project_starter.html`. If you renamed your notebook, use its file name in the command.
-
-## Final Submission
-
-Submit your GitHub repository link through Canvas.
-
-Your final repository should include:
-
-- final notebook `.ipynb`
-- HTML report exported from the notebook (in `reports/`)
-- final ABT: `outputs/movies_final_abt.csv`
-- data dictionary: `outputs/movies_data_dictionary.csv`
-- model metrics or structured analysis outputs
-- presentation or recording, according to Canvas instructions
-
-If your repository is private, make sure the instructor has access before submitting the link.
-
-## Academic Integrity and AI Use
-
-- Your commit history will be reviewed. Commit and push regularly as you work. Do not upload everything in one large commit at the end.
-- At the end of your final notebook, include a markdown cell titled **AI use disclosure**. State which AI tools you used and what you used them for, or write "None".
-- You may be asked to explain any part of your code or analysis.
+1. Obtain a personal Gemini API key through Google AI Studio.
+2. Run the notebook until reaching the Gemini integration section.
+3. Enter

@@ -1,0 +1,105 @@
+promotion_rank,movieId,title,primary_genre,predicted_probability,ai_recommendation
+1,3089,Bicycle Thieves,Drama,0.995,"**1. Target Audience**
+Film enthusiasts, students and professors of cinema studies, classic film collectors, and subscribers who actively engage with international art-house or historical drama catalogs. 
+
+**2. Promotional Strategy**
+Position the film as an essential milestone in global cinema history—specifically highlighting its foundational role in the Italian Neorealism movement. Frame the viewing experience around its emotional resonance and historical significance rather than mainstream entertainment value, leveraging curated collections like ""The Roots of Modern Cinema"" to drive discovery.
+
+**3. Recommended Marketing Channel**
+In-app editorial curation and targeted push notifications. Highlighting the film within a dedicated ""Masterpieces of World Cinema"" carousel or newsletter targets users who have previously streamed critically acclaimed dramas or foreign-language films.
+
+**4. Sample Promotional Message**
+> *""Experience the film that changed cinema forever. Rediscover the 1948 Italian masterpiece, **Bicycle Thieves**—streaming now in our Classic Cinema collection.""*
+
+**5. Business Rationale**
+Promoting critically acclaimed historical titles diversifies the streaming platform's content library utilization, appealing to niche, highly engaged subscriber segments. Because the model estimates a high probability of a positive audience rating among targeted viewers, surfacing this title can increase catalog depth perception and satisfy cinephile demographics without requiring high-cost marketing acquisition campaigns.
+
+**6. Potential Risk or Limitation**
+The model’s high predicted probability is an estimate and does not guarantee broad audience satisfaction. *Bicycle Thieves* is a black-and-white, foreign-language film with a deliberate, slow-paced narrative style from 1948, which may alienate casual viewers who prefer contemporary pacing or mainstream genres. Human review should ensure the title is targeted strictly to users with a demonstrated interest in classic or international cinema to prevent churn or dissatisfaction."
+2,934,Father of the Bride,Comedy,0.975,"Based on the data provided and the model estimate indicating a 97.50% predicted probability of a high audience rating, here is a practical promotional recommendation for *Father of the Bride* (1950):
+
+**1. Target Audience**
+*   **Primary Segment:** Classic film enthusiasts, fans of Golden Age Hollywood cinema, and older demographics nostalgic for mid-century comedies (e.g., Baby Boomers and Generation X).
+*   **Secondary Segment:** Family audiences and couples looking for multi-generational, wholesome weekend viewing, particularly during traditional wedding planning seasons.
+
+**2. Promotional Strategy**
+*   Position the film as part of a curated ""Classic Comedy"" or ""Timeless Family Dynamics"" collection. Frame the promotion around the universal, relatable humor of family milestones and wedding planning to capture both classic cinema fans and casual viewers looking for lighthearted, comforting content.
+
+**3. Recommended Marketing Channel**
+*   **Curated In-App Carousel / Homepage Banner:** Feature the title prominently on the streaming platform’s homepage under a dedicated thematic rail (e.g., ""Classic Comedies"" or ""Unforgettable Family Laughs"") to maximize organic discovery for active users browsing the library.
+
+**4. Sample Promotional Message**
+*   *Headline:* Timeless Laughs: *Father of the Bride* (1950)
+*   *Body:* Rediscover the original comedy classic starring Spencer Tracy and Elizabeth Taylor. Stream the heartwarming story of wedding planning chaos today.
+
+**5. Business Rationale**
+*   Catalog titles like *Father of the Bride* require minimal promotional overhead while offering valuable depth to the platform's library. High model estimates suggest that surfacing this title to the right niche of classic film fans can increase catalog utilization and overall user satisfaction without the need for high-cost acquisition campaigns.
+
+**6. Potential Risk or Limitation**
+*   The 97.50% predicted probability is a statistical model estimate and does not guarantee that modern audiences will universally engage with 1950s black-and-white cinema pacing and aesthetics. Additionally, younger demographics may require more contextualization or curation to bridge the generational gap.
+
+*Note: All recommendations are subject to human review.*"
+3,926,All About Eve,Drama,0.975,"Based on the model estimate indicating a 97.50% predicted probability of a high audience rating for *All About Eve* (1950), here is a practical promotional recommendation. 
+
+*All recommendations are subject to human review and are treated as model estimates rather than guarantees of audience satisfaction.*
+
+---
+
+### 1. Target Audience
+* **Primary Segment:** Classic film enthusiasts, cinephiles, and students or scholars of cinema history.
+* **Secondary Segment:** Fans of sharp dialogue, character-driven dramas, and classic Hollywood storytelling who actively seek out critically acclaimed legacy content.
+
+### 2. Promotional Strategy
+* **Curated Collection Placement:** Position the film within a curated on-platform collection (e.g., ""Award Season Legends,"" ""Masterclasses in Screenwriting,"" or ""Classic Hollywood Icons"") to provide necessary context and visibility.
+* **Thematic Framing:** Highlight the film’s enduring themes of ambition, mentorship, betrayal, and the backstage realities of the entertainment industry to resonate with contemporary viewers who enjoy psychological dramas.
+
+### 3. Recommended Marketing Channel
+* **In-App Banner and Email Newsletter:** Utilize owned media channels, specifically targeted email newsletters highlighting classic cinema additions and curated carousels on the platform's home screen. This directly reaches users who have previously streamed older dramas or prestige films without incurring external media acquisition costs.
+
+### 4. Sample Promotional Message
+> *""Step behind the velvet curtain of Broadway. Winner of six Academy Awards, including Best Picture, the sharp-witted classic **All About Eve** arrives on the platform. Stream a timeless masterpiece of ambition and betrayal today.""*
+
+### 5. Business Rationale
+* *All About Eve* is a historically significant, critically revered title with a high model-estimated likelihood of satisfying viewers who choose to watch it. Promoting established, high-acclaim catalog titles enhances the perceived depth and prestige of the platform's library, catering to high-intent niche audiences while maximizing the value of existing licensing assets.
+
+### 6. Potential Risk or Limitation
+* **Narrow Appeal and Pacing:** As a black-and-white film from 1950 with a 138-minute runtime and a heavy reliance on dialogue rather than visual action, the film may face resistance from broader, mainstream demographics accustomed to modern pacing and aesthetics. Over-promoting the title to audiences without an established interest in classic cinema could lead to low initial view completion rates."
+4,1276,Cool Hand Luke,Crime,0.97,"**1. Target Audience**
+*   Classic cinema enthusiasts, fans of 1960s counterculture cinema, and drama/crime aficionados who appreciate character-driven stories of rebellion and anti-authoritarian themes. 
+
+**2. Promotional Strategy**
+*   Position the film around its enduring cultural themes of individualism and defiance against oppressive systems. The strategy will leverage nostalgia for classic Hollywood while framing the movie's message as timeless and universally appealing to modern viewers looking for substance and critical acclaim in their streaming choices.
+
+**3. Recommended Marketing Channel**
+*   Platform-owned digital channels, specifically curated in-app collections (e.g., ""Timeless Anti-Heroes"" or ""Classic Crime & Drama"") paired with targeted email newsletters sent to users who frequently watch classic films or 20th-century dramas.
+
+**4. Sample Promotional Message**
+*   *Subject:* What we've got here is a failure to communicate—unless you're streaming this classic.
+*   *Body:* Experience Paul Newman’s iconic, rule-breaking performance in the 1967 masterpiece *Cool Hand Luke*. Stream it tonight and see why true rebellion never goes out of style. Now available on the platform.
+
+**5. Business Rationale**
+*   With a high model-estimated probability of a positive audience rating (97.00%), promoting *Cool Hand Luke* is a low-risk way to drive engagement among subscribers who value critically acclaimed catalog content. Highlighting existing catalog titles maximizes the value of the platform's licensing library without requiring new content acquisition spend.
+
+**6. Potential Risk or Limitation**
+*   The high predicted rating is a statistical model estimate and does not guarantee that modern viewers, particularly younger demographics accustomed to faster-paced modern editing, will engage with a 126-minute film from 1967. Furthermore, all promotional efforts remain subject to human review and approval prior to deployment."
+5,1247,The Graduate,Drama,0.96,"**Promotional Recommendation: The Graduate (1967)**
+
+*Note: The following recommendation is based on a model-estimated probability and is subject to human review. It does not constitute a guarantee of audience satisfaction.*
+
+**1. Target Audience**
+Film enthusiasts, classic cinema buffs, and younger demographic cohorts (Millennials and Gen Z) interested in culturally significant coming-of-age stories, mid-century modern aesthetics, and satirical social commentary. 
+
+**2. Promotional Strategy**
+Position the film around its enduring cultural relevance and iconic pop-culture touchstones—specifically its themes of youthful alienation, generational divides, and the classic Simon & Garfunkel soundtrack. The campaign will leverage the film's status as a timeless cinematic milestone to drive curiosity among younger viewers while evoking nostalgia for classic film fans.
+
+**3. Recommended Marketing Channel**
+Curated in-app carousels (e.g., ""Timeless Masterpieces"" or ""Iconic Coming-of-Age"") paired with targeted push notifications and organic social media content on platforms with visually driven, film-literate communities (such as Letterboxd integrations or Instagram/TikTok film-culture fan pages).
+
+**4. Sample Promotional Message**
+> *""Plastics? No, just pure cinematic gold. Experience the 1967 masterpiece that defined a generation. Stream The Graduate today.""*
+
+**5. Business Rationale**
+With a high model-estimated probability of a strong audience rating (96.00%), *The Graduate* represents a low-risk, high-affinity catalog asset. Promoting established, critically acclaimed titles efficiently satisfies user demand for prestige cinema without the marketing overhead required for new releases, helping to maintain library engagement and user retention.
+
+**6. Potential Risk or Limitation**
+While the predictive model indicates a high likelihood of positive reception, historical pacing, 1960s cinematic styles, and dated social norms may not resonate with all modern viewers, potentially leading to drop-off among audiences accustomed to contemporary narrative structures."

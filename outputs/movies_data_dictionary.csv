@@ -1,0 +1,33 @@
+column_name,data_type,description,source,transformation_or_derivation,notes_or_concerns
+movieId,int64,Unique movie identifier,movies_metadata.csv,Original identifier,Primary key
+tmdbId,int64,TMDB movie identifier,movies_metadata.csv,Original identifier,
+imdb_id,str,IMDb movie identifier,movies_metadata.csv,Original identifier,
+title,str,Movie title,movies_metadata.csv,Original value,
+original_title,str,Original movie title,movies_metadata.csv,Original value,
+original_language,str,Original language of the movie,movies_metadata.csv,Original value,
+release_date,str,Movie release date,movies_metadata.csv,Original value,
+runtime,float64,Movie duration in minutes,movies_metadata.csv,Original value,May contain missing values
+budget,float64,Movie production budget,movies_metadata.csv,Original value,Zero may represent an unknown budget
+revenue,float64,Reported movie revenue,movies_metadata.csv,Original value,Zero may represent unknown revenue
+popularity,float64,TMDB popularity score,movies_metadata.csv,Original value,May change over time
+vote_average,float64,Average TMDB vote score,movies_metadata.csv,Original value,Not used as a model predictor
+vote_count,float64,Number of TMDB votes,movies_metadata.csv,Original value,
+genres,str,Movie genre information,movies_metadata.csv,Original value,
+production_companies,str,Companies involved in production,movies_metadata.csv,Original value,
+production_countries,str,Countries involved in production,movies_metadata.csv,Original value,
+adult,bool,Adult content indicator,movies_metadata.csv,Original value,
+status,str,Movie release status,movies_metadata.csv,Original value,
+genres_list,str,List of movie genres,movies_metadata.csv,Curated genre list,
+primary_genre,str,Primary movie genre,movies_metadata.csv,Curated primary genre,Model predictor
+release_year,int64,Year the movie was released,movies_metadata.csv,Derived from release date,Model predictor
+average_user_rating,float64,Mean user rating per movie,ratings.csv,Mean grouped by movieId,Used to construct target
+rating_count,int64,Number of user ratings per movie,ratings.csv,Count grouped by movieId,Used to determine eligibility
+rating_std,float64,Standard deviation of user ratings,ratings.csv,Standard deviation grouped by movieId,May be missing for movies with fewer than two ratings
+first_rating_date,str,Earliest recorded user rating date,ratings.csv,Minimum rating date by movieId,
+last_rating_date,str,Latest recorded user rating date,ratings.csv,Maximum rating date by movieId,
+director,str,Movie director,credits_curated.csv,Merged by movieId,May contain missing values
+top_cast,str,Main cast members,credits_curated.csv,Merged by movieId,May contain missing values
+keywords_list,str,Keywords associated with the movie,keywords_curated.csv,Merged by movieId,May contain missing values
+rating_target_eligible,bool,Whether a movie qualifies for modeling,ABT,Rating count of at least 20,Excludes movies with insufficient ratings
+high_user_rating,Int64,Binary high-rating classification target,ABT,"1 if average rating is at least 3.75, otherwise 0 for eligible movies",Missing for ineligible movies
+has_budget,int64,Indicator of available positive budget,ABT,Derived from budget greater than zero,Model predictor
