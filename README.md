@@ -1,4 +1,4 @@
-# BAN 6003 Final Project Option 1: Movies and Audience Ratings
+# Using Movie Data to Guide Content Promotion
 
 **BAN 6003: Data Management and Analytics Integration**  
 **Final Project GitHub Template**
@@ -12,7 +12,7 @@ Detailed project instructions, milestone requirements, due dates, rubric, report
 Open:
 
 ```bash
-notebooks/movies_project_starter.ipynb
+notebooks/movie_promotion_analysis.ipynb
 ```
 
 The notebook includes starter sections for:
